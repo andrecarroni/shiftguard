@@ -1,0 +1,16 @@
+{
+  "workers": [
+    {"id":"Ana","skills":["ward","icu"],"max_minutes":1440},
+    {"id":"Bruno","skills":["ward"],"max_minutes":1440},
+    {"id":"Clara","skills":["icu"],"max_minutes":1440},
+    {"id":"Diego","skills":["ward","icu"],"max_minutes":1440,"unavailable":[{"start":"2027-01-04T07:00:00-03:00","end":"2027-01-04T19:00:00-03:00"}]}
+  ],
+  "shifts":[
+    {"id":"ward-day-1","skill":"ward","start":"2027-01-04T07:00:00-03:00","end":"2027-01-04T19:00:00-03:00","required":2},
+    {"id":"icu-night-1","skill":"icu","start":"2027-01-04T19:00:00-03:00","end":"2027-01-05T07:00:00-03:00","required":1},
+    {"id":"ward-day-2","skill":"ward","start":"2027-01-05T07:00:00-03:00","end":"2027-01-05T19:00:00-03:00","required":2},
+    {"id":"icu-night-2","skill":"icu","start":"2027-01-05T19:00:00-03:00","end":"2027-01-06T07:00:00-03:00","required":2}
+  ],
+  "min_rest_minutes":660,
+  "node_limit":25000
+}

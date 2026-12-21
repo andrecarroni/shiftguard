@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ShiftGuard — Planejamento de escalas</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="brand"><span class="mark">S</span> ShiftGuard</div><a href="/docs">API / OpenAPI ↗</a></header>
+<main>
+<div class="intro"><p>GESTÃO DE COBERTURA</p><h1>Planeje escalas sem conflitos.</h1><p>Distribua plantões por especialidade, disponibilidade, limites de horas e descanso mínimo.</p></div>
+<div class="layout"><section class="panel"><h2>Dados de entrada</h2><p>Edite os dados fictícios ou importe um plano JSON próprio.</p>
+<div class="buttons"><button id="load" class="secondary">Exemplo fictício</button><label class="secondary upload">Importar JSON<input type="file" id="file" accept=".json,application/json"></label></div>
+<label for="editor">Plano de cobertura (JSON)</label><textarea id="editor" spellcheck="false"></textarea>
+<button id="run">Gerar escala →</button><p role="status" id="status" aria-live="polite"></p></section>
+<section class="panel"><div class="panel-head"><h2>Resultado</h2><button class="secondary" id="download" disabled>Exportar JSON</button></div>
+<div class="metrics"><div><span>Cobertos</span><strong id="covered">—</strong></div><div><span>Lacunas</span><strong id="gaps">—</strong></div><div><span>Cobertura</span><strong id="percent">—</strong></div></div>
+<p id="proof">Execute um plano para verificar a distribuição.</p>
+<div id="shifts"></div><h3>Carga horária</h3><div id="loads"></div></section></div></main>
+<footer>Projeto de portfólio · Dados sintéticos · Não substitui a validação da gestão de pessoal.</footer>
+<script src="/static/app.js" defer></script></body></html>
